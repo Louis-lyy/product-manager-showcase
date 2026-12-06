@@ -25,7 +25,7 @@ function show(title, content) {
 }
 
 function asset(work, key) {
-  return './assets/' + encodeURIComponent(work.id) + '/' + key;
+  return work[key + 'Path'];
 }
 
 function tagsFor(work) {
@@ -57,6 +57,7 @@ function detail(work) {
   if (work.attachment) {
     const link = el('a', '下载 ' + work.attachment, 'outline');
     link.href = asset(work, 'attachment');
+    link.download = work.attachment;
     actions.append(link);
   }
   body.append(actions);
