@@ -12,31 +12,31 @@
     "link": "",
     "cover": true,
     "attachment": "",
-    "coverPath": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-cover.jpg",
+    "coverPath": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-cover-eea0d4a3b46d.jpg",
     "gallery": [
       {
         "label": "首页",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-1.jpg"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-1-e37cf5289af5.jpg"
       },
       {
         "label": "景区景点",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-2.jpg"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-2-676e6e948138.jpg"
       },
       {
         "label": "附近探索",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-3.png"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-3-cb5b2422fd0b.png"
       },
       {
         "label": "本地美食",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-4.jpg"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-4-a00a35c5fb0c.jpg"
       },
       {
         "label": "酒店住宿",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-5.jpg"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-5-292b625437c4.jpg"
       },
       {
         "label": "活动订票",
-        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-6.jpg"
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-6-995191044baa.jpg"
       }
     ]
   }
