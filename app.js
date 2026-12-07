@@ -19,6 +19,7 @@ function button(text, action, className = 'outline') {
 }
 
 function show(title, content) {
+  modal.classList.toggle('prd-modal', content.classList.contains('prd-content'));
   $('#modal-title').textContent = title;
   $('#modal-body').replaceChildren(content);
   if (!modal.open) modal.showModal();
@@ -42,7 +43,7 @@ function coverFor(work, className) {
 }
 
 function detail(work) {
-  const body = el('div');
+  const body = el('div', '', work.category === 'PRD需求文档' ? 'prd-content' : '');
   if (work.cover && !work.gallery?.length) body.append(coverFor(work, 'detail-cover'));
   body.append(el('p', work.category, 'eyebrow'),
     el('p', work.description || '暂无简介', 'description'), tagsFor(work));
