@@ -43,9 +43,22 @@ function coverFor(work, className) {
 
 function detail(work) {
   const body = el('div');
-  if (work.cover) body.append(coverFor(work, 'detail-cover'));
+  if (work.cover && !work.gallery?.length) body.append(coverFor(work, 'detail-cover'));
   body.append(el('p', work.category, 'eyebrow'),
     el('p', work.description || '暂无简介', 'description'), tagsFor(work));
+  if (work.gallery?.length) {
+    const gallery = el('div', '', 'design-gallery');
+    for (const item of work.gallery) {
+      const figure = el('figure');
+      const image = el('img');
+      image.src = item.path;
+      image.alt = item.label;
+      image.loading = 'lazy';
+      figure.append(image, el('figcaption', item.label));
+      gallery.append(figure);
+    }
+    body.append(gallery);
+  }
   const actions = el('div', '', 'actions');
   if (work.link) {
     const link = el('a', '打开作品外链', 'outline');
