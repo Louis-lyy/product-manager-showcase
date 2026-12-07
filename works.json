@@ -1,19 +1,96 @@
 [
   {
-    "id": "8bb73f13-afff-5fd0-989e-aa80e17415b2",
-    "title": "承运商准入与仓储物流 PRD",
-    "description": "10 页需求规格说明书节选。包含承运商准入流程、角色与权限、系统功能结构、业务规则、原型界面及字段说明。",
+    "id": "a8d1242e-bf21-5a15-af15-80ed76563544",
+    "title": "仓储物流资源管理 PRD",
+    "description": "展示仓储资源管理主流程、系统架构、依赖关系、注册原型及业务规则。",
     "category": "PRD需求文档",
     "tags": [
       "B端产品",
-      "承运商管理",
       "仓储物流"
     ],
     "link": "",
     "cover": true,
-    "attachment": "承运商准入与仓储物流-PRD案例节选.pdf",
-    "coverPath": "./assets/8bb73f13-afff-5fd0-989e-aa80e17415b2-cover-17ad31616297.png",
-    "attachmentPath": "./assets/8bb73f13-afff-5fd0-989e-aa80e17415b2-attachment-d9a9657902ad.pdf"
+    "attachment": "",
+    "coverPath": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-cover-37c7d2474c5b.jpg",
+    "gallery": [
+      {
+        "label": "项目目标、建设范围与术语",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-1-a3475a521502.jpg"
+      },
+      {
+        "label": "仓储物流资源管理主流程",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-2-fcbcd47ad461.jpg"
+      },
+      {
+        "label": "系统功能结构与清单",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-3-02c04e60eee8.jpg"
+      },
+      {
+        "label": "关联需求与系统依赖",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-4-0a02bea93aad.jpg"
+      },
+      {
+        "label": "注册流程、业务规则与字段",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-5-64d0bbb30cbb.jpg"
+      },
+      {
+        "label": "仓储资源注册原型",
+        "path": "./assets/a8d1242e-bf21-5a15-af15-80ed76563544-gallery-6-7256b107787a.jpg"
+      }
+    ]
+  },
+  {
+    "id": "22db11e7-1c02-55ed-9d14-de4af2a2e882",
+    "title": "智慧文旅运营后台 PRD",
+    "description": "展示项目目标、后台模块、用户角色、系统菜单，以及登录和运营工作台需求。",
+    "category": "PRD需求文档",
+    "tags": [
+      "文旅",
+      "AI应用",
+      "运营后台"
+    ],
+    "link": "",
+    "cover": true,
+    "attachment": "",
+    "coverPath": "./assets/22db11e7-1c02-55ed-9d14-de4af2a2e882-cover-9d9b4961d579.jpg",
+    "gallery": [
+      {
+        "label": "项目概述与建设目标",
+        "path": "./assets/22db11e7-1c02-55ed-9d14-de4af2a2e882-gallery-1-c6b1c25adb09.jpg"
+      },
+      {
+        "label": "模块划分与用户角色",
+        "path": "./assets/22db11e7-1c02-55ed-9d14-de4af2a2e882-gallery-2-b86d1d3e2097.jpg"
+      },
+      {
+        "label": "系统菜单结构",
+        "path": "./assets/22db11e7-1c02-55ed-9d14-de4af2a2e882-gallery-3-c048a96f98ef.jpg"
+      },
+      {
+        "label": "登录与工作台需求",
+        "path": "./assets/22db11e7-1c02-55ed-9d14-de4af2a2e882-gallery-4-6393e178d0a7.jpg"
+      }
+    ]
+  },
+  {
+    "id": "0441a4de-7d19-58b1-8a0f-9a62076fa40e",
+    "title": "供应商管理 PRD 目录",
+    "description": "目录节选，涵盖供应商准入、信息变更、品类管理和绩效考核。",
+    "category": "PRD需求文档",
+    "tags": [
+      "供应商管理",
+      "需求目录"
+    ],
+    "link": "",
+    "cover": true,
+    "attachment": "",
+    "coverPath": "./assets/0441a4de-7d19-58b1-8a0f-9a62076fa40e-cover-387e26c932d1.jpg",
+    "gallery": [
+      {
+        "label": "供应商管理需求目录",
+        "path": "./assets/0441a4de-7d19-58b1-8a0f-9a62076fa40e-gallery-1-ab70bbb38a34.jpg"
+      }
+    ]
   },
   {
     "id": "beac6f13-cb1a-4e45-b857-fd0a3b7f2158",
