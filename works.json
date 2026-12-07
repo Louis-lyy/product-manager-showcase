@@ -1,17 +1,43 @@
 [
   {
     "id": "beac6f13-cb1a-4e45-b857-fd0a3b7f2158",
-    "title": "某项目二期原型 V3",
-    "description": "二期移动端原型节选。展示两种套餐选择页面，包含套餐卡片、价格信息和底部操作入口。",
+    "title": "文旅小程序 · 移动端设计",
+    "description": "六张移动端设计稿，展示从首页发现到景区探索、周边查找、美食住宿和活动订票的页面。",
     "category": "原型设计",
     "tags": [
       "移动端",
-      "墨刀",
+      "文旅",
       "原型设计"
     ],
     "link": "",
     "cover": true,
     "attachment": "",
-    "coverPath": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-cover.png"
+    "coverPath": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-cover.jpg",
+    "gallery": [
+      {
+        "label": "首页",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-1.jpg"
+      },
+      {
+        "label": "景区景点",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-2.jpg"
+      },
+      {
+        "label": "附近探索",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-3.png"
+      },
+      {
+        "label": "本地美食",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-4.jpg"
+      },
+      {
+        "label": "酒店住宿",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-5.jpg"
+      },
+      {
+        "label": "活动订票",
+        "path": "./assets/beac6f13-cb1a-4e45-b857-fd0a3b7f2158-gallery-6.jpg"
+      }
+    ]
   }
 ]
